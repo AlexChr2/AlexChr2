@@ -2,8 +2,8 @@
 	<img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0897FF&text=Hey!%20I'm%20Alex%20👋&reversal=false&animation=scaleIn&section=header&textBg=false&fontAlign=50&stroke=FDBA7E&strokeWidth=2&desc=and%20I%20welcome%20you%20to%20my%20profile!&descAlignY=55&descSize=22&fontAlignY=35">
 </p>
 
-# 💻 Junior Backend Developer
-**.NET Developer | Backend Enthusiast | Lifelong Learner**
+# 💻 Junior Full-Stack Developer
+**.NET Developer | Backend Focused | Lifelong Learner**
 
 I'm a junior software developer passionate about building practical web applications that improve our way of life.  
 Recently graduated with a degree in **Information Technology** from **University of Piraeus**, focusing on backend development.
