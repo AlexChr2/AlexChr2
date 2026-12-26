@@ -6,7 +6,7 @@
 **.NET Developer | Backend Focused | Lifelong Learner**
 
 I'm a junior software developer passionate about building practical web applications that improve our way of life.  
-Recently graduated with a degree in **Information Technology** from **University of Piraeus**, focusing on backend development.
+Recently graduated with a degree in **Information Technology** from **University of Piraeus**, focusing on backend development. Currently working at **[CubeIQ LTD™](https://www.cubeiq.gr/)**.
 
 ## 🚀 Projects
 Here are some of my best projects, you can explore them below 👇  
